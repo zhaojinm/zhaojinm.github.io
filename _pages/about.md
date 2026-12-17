@@ -38,6 +38,7 @@ redirect_from:
 
 <div class="news-list">
   <ul>
+    <li><span>Dec. 2026:</span> 🎉 Three papers are accepted at ICLR 2027.</li>
     <li><span>Sept. 2026:</span> 🎉 Two papers are accepted at NeurIPS 2026.</li>
     <li><span>Aug. 2026:</span> 🎉 Four papers are accepted at EMNLP 2026, two main conference and two Findings.</li>
     <li><span>Jul. 2026:</span> 🎉 One paper is accepted at COLM 2026.</li>
@@ -45,10 +46,6 @@ redirect_from:
     <li><span>Apr. 2026:</span> 🎉 Three papers are accepted at ACL 2026, one main conference and two Findings.</li>
     <li><span>Feb. 2026:</span> 🎉 One paper is accepted at CVPR 2026.</li>
     <li><span>Jan. 2026:</span> 🎉 One paper is accepted at ICLR 2026.</li>
-    <li><span>Nov. 2025:</span> 🎉 One paper is accepted at AAAI 2026.</li>
-    <li><span>Aug. 2025:</span> 🎉 One paper is accepted at EMNLP 2025 Main.</li>
-    <li><span>Jul. 2025:</span> 🎉 One paper is accepted at COLM 2025.</li>
-    <li><span>May 2025:</span> 🎉 Four papers are accepted at ACL 2025.</li>
   </ul>
 </div>
 
@@ -67,6 +64,7 @@ redirect_from:
   <section id="pub-efficient-llm">
     <h3>Efficient LLMs · Systems · Compilers</h3>
     <div class="paper-list">
+      <article class="paper-card"><div><h4>FedC²: From Client Compatibility to Class Complementarity for Federated Learning from Label Proportions</h4><p>J. Wu, W. Li, <strong>J. Zhao</strong>, Y. Fu, Z. Kou</p></div><span class="venue">ICLR 2027</span></article>
       <article class="paper-card"><div><h4>BoostMerge: Headroom-Weighted Residual Refinement for Model Merging</h4><p>J. Huang and 5 others and <strong>J. Zhao</strong><sup>†</sup></p></div><span class="venue">NeuralArtifacts @ NeurIPS 2026</span></article>
       <article class="paper-card"><div><h4>VideoNav: Cost-Aware Index Navigation for Long Video Understanding</h4><p>Y. Hui, Y. Li, R. Kong, X. Chen, <strong>J. Zhao</strong>, D. Yin, H. Zhang</p></div><span class="venue">EMNLP Findings 2026</span></article>
       <article class="paper-card"><div><h4>Beyond Step Pruning: Information Theory Based Step-level Optimization for Self-Refining LLMs</h4><p><strong>J. Zhao</strong>, E. Xue, H. Wu, Z. Li, Z. Sun, S. Wang, X. Chen, G. Penn</p></div><span class="venue">AAAI 2026</span></article>
@@ -84,6 +82,7 @@ redirect_from:
   <section id="pub-post-training">
     <h3>Post-training · Reasoning · Agents</h3>
     <div class="paper-list">
+      <article class="paper-card"><div><h4>Retaining History Is Not Maintaining State: StateCommit for Persistent World Models</h4><p>J. Wu, Z. Kou, B. Zhang, <strong>J. Zhao</strong>, Y. Fu, A. Wuerkaixi, K. Yan, S. Zhou, S. Cui</p></div><span class="venue">ICLR 2027</span></article>
       <article class="paper-card"><div><h4>Staying in the Sweet Spot: Responsive Reasoning Evolution via Capability-Adaptive Hint Scaffolding</h4><p>Z. Li, Z. Sun, <strong>J. Zhao</strong>, E. Min, Y. Zeng, H. Wu, H. Cai, S. Wang, D. Yin, X. Chen, Z.-H. Deng</p></div><span class="venue">NeurIPS 2026</span></article>
       <article class="paper-card"><div><h4>Not All Preferences Are Created Equal: Stability-Aware and Gradient-Efficient Alignment for Reasoning Models</h4><p>H. Wu, H. Cai, <strong>J. Zhao</strong>, X. Chen, Z. Li, Z. Zhao, S. Wang, Y. Li, D. Yin</p></div><span class="venue">EMNLP 2026</span></article>
       <article class="paper-card"><div><h4>Act More, Decide Less: Skill-Guided Adaptive Action Chunking for Long-Horizon LLM Agents</h4><p>Y. Yang, C. Jin, <strong>J. Zhao</strong>, J. Wu, Y. Zhou, Z. Wang, Z. Wang, M. Zhou, D. Metaxas</p></div><span class="venue">EMNLP Findings 2026</span></article>
@@ -113,6 +112,7 @@ redirect_from:
   <section id="pub-eval">
     <h3>LLM Evaluation · Reliability · Interpretability</h3>
     <div class="paper-list">
+      <article class="paper-card"><div><h4>Trust the Brand, Lose Control: How Identity Hijacks LLM Agent Orchestration</h4><p>X. Mao, R. Qian, L. Chen, Y. Gao, J. Liao, J. Cai, <strong>J. Zhao</strong>, C. Wang</p></div><span class="venue">ICLR 2027</span></article>
       <article class="paper-card"><div><h4>Taming CoT Obfuscation in VLMs: From Mechanistic Evidence to Activation-Level Enforcement</h4><p>X. Mao, J. Zhu, <strong>J. Zhao</strong>, T. Liu, X. Chu, C. Wang, B. Han</p></div><span class="venue">NeurIPS 2026</span></article>
       <article class="paper-card"><div><h4>All Circuits Lead to Rome: Rethinking Functional Anisotropy in Circuit and Sheaf Discovery for LLMs</h4><p>X. Chen, M. Jin, J. Niu, Y. Yin, <strong>J. Zhao</strong>, B. Guo, D. N. Metaxas, Z. Wang, Y. Yue, G. Penn</p></div><span class="venue">ICML 2026</span></article>
       <article class="paper-card"><div><h4>Fin-Bias: Comprehensive Evaluation for LLM Decision-Making under Human Bias in Finance Domain</h4><p>X. Hu and <strong>J. Zhao</strong></p></div><span class="venue">ACL Findings 2026</span></article>
