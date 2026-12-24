@@ -9,7 +9,7 @@ redirect_from:
 
 <div class="home-intro">
   <p>
-    I am an incoming postdoctoral researcher at Weill Cornell Medicine, where I will work with
+    I am a postdoctoral researcher at Weill Cornell Medicine, where I will work with
     <a href="https://pengyifan.com/">Prof. Yifan Peng</a>.
     I received my Ph.D. in Computer Science from the University of Toronto under the supervision of
     <a href="https://www.cs.toronto.edu/~gpenn/">Prof. Gerald Penn</a>. I also completed my
